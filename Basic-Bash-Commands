@@ -22,3 +22,15 @@ These are foundational Bash commands used to navigate and manage files and direc
 
 * **`shutdown`** — Shuts down or restarts the system.
   Example: `shutdown -r now` — Restarts the system immediately.
+
+Shell Tips and Tricks
+
+Tab completion and command history can make working in Bash far more efficient and less frustrating. Get comfortable with both early on, along with these other tips for easier use:
+
+Tab completion-Get in the habit of using Tab completion for speed and to minimize typos.
+
+Use command history instead of rewriting long commands-If you make a typo in a command or file name, don't manually retype the whole line. Press the Up Arrow to recall the last command, then use the Left and Right Arrow keys to move to the mistake and correct it.
+
+Read the command backward-When troubleshooting, start from the right side of the command and read to the left. This makes it easier to spot missing or duplicate characters.
+
+Clear the screen-Use the clear command to wipe the CLI of all text. This is handy when starting a new task and you want to remove distracting output from previous commands.
