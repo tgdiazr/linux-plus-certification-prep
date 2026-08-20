@@ -1,0 +1,24 @@
+## Common Bash Commands
+
+These are foundational Bash commands used to navigate and manage files and directories in Linux. They come up constantly throughout this course, so it's worth getting comfortable with them early.
+
+* **`ls`** — Lists the contents of a directory.
+  Example: `ls /tmp` — Lists the contents of the `/tmp` directory.
+
+* **`touch`** — Creates a new empty file, or updates the timestamp of an existing one.
+  Example: `touch newfile.txt` — Creates a new file named `newfile.txt`.
+
+* **`cd`** — Changes the current working directory.
+  Example: `cd /etc` — Switches to the `/etc` directory.
+
+* **`cat`** — Displays the full contents of a text file.
+  Example: `cat data.txt` — Prints the contents of `data.txt` to the screen.
+
+* **`less`** — Displays file contents one screen at a time.
+  Example: `less data.txt` — Lets you page through `data.txt` when it's too long to fit on one screen.
+
+* **`tree`** — Displays a directory's structure as a visual tree.
+  Example: `tree /etc` — Shows the subdirectories and files inside `/etc` in tree form.
+
+* **`shutdown`** — Shuts down or restarts the system.
+  Example: `shutdown -r now` — Restarts the system immediately.
